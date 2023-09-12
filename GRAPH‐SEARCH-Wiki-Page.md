@@ -1,8 +1,7 @@
 ```diff
-- Check out our use cases - 
+- Check out our use cases! - 
 ``` 
-
-described [here](./Use-Cases)
+They are described [here](./Use-Cases) and are featured on [GRAPH-SEARCH](http://gmql.eu/graph-search/) home page.
 
 ***
 
