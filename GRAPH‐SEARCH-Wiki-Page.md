@@ -24,7 +24,7 @@ GRAPH-SEARCH is built on top of state-of-the-art graph and data technologies: [N
 
 `47.198.965 RELATIONS`
 
-### Check out our use cases in the [dedicated page](Use-Cases).
+**Check out our use cases in the [dedicated page](Use-Cases).**
 
 ***
 
