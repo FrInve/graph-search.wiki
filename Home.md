@@ -1,20 +1,17 @@
-Our motivation
+## Our motivation
 Searching for information over graphs is rather intuitive, as users can express queries in the form of graph patterns. We consider the use of “graphical abstracts” (small graphs of concepts) as a means for expressing graph searches over existing biomedical literature, providing an interesting new application for exploring the supporting literature of given research findings.
 
- What data does GRAPH-SEARCH contain?
+## What data does GRAPH-SEARCH contain?
 We experiment our approach on the broad spectrum of COVID-19 research, which has many aspects yet to be explored. Extensive text material is available, especially in the COVID-19 Open Research Dataset ([CORD-19](https://github.com/allenai/cord19)), a corpus of more than one million scientific studies' abstracts created to accelerate the research against the disease.
 To make CORD-19 searchable with graph patterns, we summarize its content as a graph of ontological terms (from [UMLS](https://www.nlm.nih.gov/research/umls/index.html) terminology and [CIDO](https://github.com/cido-ontology/cido) ontology) that co-occur in the scientific abstracts.
 
- What is GRAPH-SEARCH?
+## What is GRAPH-SEARCH?
 GRAPH-SEARCH, a search engine for the exploration of scientific literature using the “graphical abstract” paradigm. GRAPH-SEARCH outputs a list of ranked publications relevant for the user query.
 GRAPH-SEARCH is built on top of state-of-the-art graph and data technologies: [Neo4j](https://neo4j.com/product/neo4j-graph-database/), [MariaDB](https://mariadb.org/), [sciSpaCy](https://allenai.github.io/scispacy/), and [NetworkX](https://networkx.org/).
 
-662.105
-MINED PAPERS
-128.249
-CONCEPTS FOUND
-47.198.965
-RELATIONS FOUND
+`662.105 MINED PAPERS`
 
+`128.249 CONCEPTS FOUND`
 
+`47.198.965 RELATIONS FOUND`
 
