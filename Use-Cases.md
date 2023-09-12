@@ -5,7 +5,7 @@ UC4 shows the use of a Y-shaped graphical abstract; and
 UC5 and UC6 represent more complex shapes with nodes forming triangles.
 
 ## UC1. Genetic mechanisms of critical illness in COVID-19
-Pairo-Castineira et al. \cite{pairo2021genetic} aims to reveal previously undescribed molecular mechanisms of critical illness in patients with COVID-19 with genome-wide studies. 
+[(Pairo-Castineira et al., 2020)](https://www.nature.com/articles/s41586-020-03065-y) aims to reveal previously undescribed molecular mechanisms of critical illness in patients with COVID-19 with genome-wide studies. 
 The results of such studies may provide therapeutic targets to modulate the host immune response to promote survival.
 Inspired by this publication, we create a graphical abstract including relevant human genes that are related to higher or lower severity of COVID-19 (**IFNAR2**, CCR2, and TYK2 genes) and we link them to the change in the severity of the disease (see Figure 1A).
 
@@ -62,7 +62,7 @@ Graphical abstract of UC4, with UMLS concepts ids in red.}
     
 
 ##UC5. COVID-19, ACE2, and cardiovascular diseases
-Patel \emph{et~al.} in \cite{patel2021plasma} hypothesized that  SARS-CoV-2 infection could be associated with the shedding of ACE2 from cell membranes leading to increased plasma ACE2 activity levels. In their study, they evaluate the implications and the consequences of COVID-19 pathogenesis. In particular, they claim that in patients with cardiovascular diseases, there is increased “shedding” of ACE2, and higher circulating levels are associated with the downregulation of membrane-bound ACE2. 
+Patel et al. in \cite{patel2021plasma} hypothesized that  SARS-CoV-2 infection could be associated with the shedding of ACE2 from cell membranes leading to increased plasma ACE2 activity levels. In their study, they evaluate the implications and the consequences of COVID-19 pathogenesis. In particular, they claim that in patients with cardiovascular diseases, there is increased “shedding” of ACE2, and higher circulating levels are associated with the downregulation of membrane-bound ACE2. 
 The graphical abstract in Figure 5A expresses this hypothesis. Here, two relationships are not found in the semantic network; the first paths suggested by the system as possible explanations are not meaningful w.r.t. the context, thus we select alternative concepts, i.e., `Subacute Endocarditis` and `Intensive Care Unit` (see Figure 5B).
 Results can be ranked by the number of citations; we found two publications particularly interesting, by Yamaguchi et al. 
 \cite{yamaguchi2021ace2} and Gupta et al. \cite{gupta2021challenge}, as they propose solutions for the prevention and treatment of the side effects of COVID-19 for patients with cardiovascular diseases.
