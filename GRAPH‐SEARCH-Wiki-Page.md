@@ -1,6 +1,5 @@
 ```diff
-- Please be aware! -
-Check out our use cases in the [dedicated page](Use-Cases).
+- Check out our use cases in the [dedicated page](Use-Cases) -
 ```
 
 ***
