@@ -4,15 +4,18 @@ UC2 and UC3 introduce very simple linear graphical abstracts (one chain of nodes
 UC4 shows the use of a Y-shaped graphical abstract; and 
 UC5 and UC6 represent more complex shapes with nodes forming triangles.
 
+
+***
+
 ## UC1. Genetic mechanisms of critical illness in COVID-19
 [(Pairo-Castineira et al., 2020)](https://www.nature.com/articles/s41586-020-03065-y) aims to reveal previously undescribed molecular mechanisms of critical illness in patients with COVID-19 with genome-wide studies. 
 The results of such studies may provide therapeutic targets to modulate the host immune response to promote survival.
 Inspired by this publication, we create a graphical abstract including relevant human genes that are related to higher or lower severity of COVID-19 (**IFNAR2**, CCR2, and TYK2 genes) and we link them to the change in the severity of the disease (see Figure 1A).
 
-
 <p align="center">
-<img src="images/uc1.png" width="550">
+<img src="images/uc1.png" width="650">
 </p>
+
 **Figure 1.**
 GRAPH-SEARCH screens dedicated to UC1. 
     (A) Graphical abstract;
@@ -29,6 +32,10 @@ The Results page (Figure 1D) shows a publication [(Teixeira et al., 2021)](https
 This means that -- out of the five original relationships of the selected portion of the graphical abstract -- only four are explained by the publication (all except for the one between `Gene Expression` and `High`). 
 At this point, the user can consider other portions of the graphical abstract, or the entire abstract. 
 
+
+***
+
+
 ##UC2. COVID-19 and cystic fibrosis
 Cystic fibrosis is a disorder that affects mostly the lungs, the digestive system, and other organs in the body. 
 It is widely known that also COVID-19 affects the respiratory system.
@@ -36,6 +43,10 @@ _How has their connection been investigated in CORD-19?_
 The simplest possible graphical abstract in GRAPH-SEARCH holds two nodes (cystic fibrosis and COVID-19) connected by one relationship of co-occurrence. `Cystic fibrosis` is represented by UMLS concept ID C0010674; and `COVID-19` by the UMLS concept ID C5203670.
 The two concepts are not directly connected within the network; among the proposed paths in the expansion, we choose the one through the concept `Respiratory secretion viscosity alteration` (UMLS ID 3537094).
 Only one publication in CORD-19 explains this path, covering it completely, with an NPMI sum of 0.5668. [(Kratochvil et al., 2022)](https://doi.org/10.1172/jci.insight.152629) characterized the composition of respiratory secretions of intubated COVID-19 patients finding that they closely resemble those of cystic fibrosis, a minor observation unrelated to clinical severity. In general, the lack of relevant clinical references confirmed our expectation that cystic fibrosis did not impact COVID-19 severity.
+
+
+
+***
 
 ##UC3. COVID-19 and NSAIDs
 During the second year of the pandemic interest arose in the possibility of intervening at the onset of mild-to-moderate COVID-19 symptoms in outpatients (instead of hospitalized patients); it was suggested that this could prevent the progression to a more severe illness and long-term complications.
@@ -50,6 +61,9 @@ The top three results include work from
 [(Consolaro et al., 2022)](https://doi.org/10.3389/fmed.2022.785785) -- a home-treatment algorithm based on anti-inflammatory drugs; 
 [(Popovych et al., 2019)](https://doi.org/10.1016/j.amjoto.2018.10.012) -- discussing the therapeutic efficacy of the BNO 1030 extract, which is a phytotherapeutic anti-inflammatory agent; and
 [(Sava et al., 2021)](https://doi.org/10.4414/smw.2021.20550) -- exposing the results of a ninety-day treatment of patients with severe COVID with a specific NSAID drug, tocilizumab. 
+
+
+***
 
 ##UC4. Elevated blood glucose levels and COVID-19 severity
 Elevated blood glucose levels are considered a risk factor for the severity of the disease. With GRAPH-SEARCH, we compose a Y-shaped graphical abstract (see Figure 2), expressing that 
@@ -66,6 +80,9 @@ All following publications, ranked in descending order by the number of explaine
 Graphical abstract of UC4, with UMLS concepts ids in red.}
     
 
+
+***
+
 ##UC5. COVID-19, ACE2, and cardiovascular diseases
 [(Patel et al., 2019)](https://doi.org/10.1183%2F13993003.03730-2020) hypothesized that  SARS-CoV-2 infection could be associated with the shedding of ACE2 from cell membranes leading to increased plasma ACE2 activity levels. In their study, they evaluate the implications and the consequences of COVID-19 pathogenesis. In particular, they claim that in patients with cardiovascular diseases, there is increased “shedding” of ACE2, and higher circulating levels are associated with the downregulation of membrane-bound ACE2. 
 The graphical abstract in Figure 5A expresses this hypothesis. Here, two relationships are not found in the semantic network; the first paths suggested by the system as possible explanations are not meaningful w.r.t. the context, thus we select alternative concepts, i.e., `Subacute Endocarditis` and `Intensive Care Unit` (see Figure 5B).
@@ -76,6 +93,9 @@ Results can be ranked by the number of citations; we found two publications part
 </p>
 **Figure 3.**
 Graphical abstract of UC5 (A) and found paths (B)}
+
+
+***
 
 ##UC6. COVID-19 Vaccines and Myocarditis
 The side effects of vaccines are a topic of relevance.
