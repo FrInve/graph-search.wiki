@@ -11,7 +11,7 @@ Inspired by this publication, we create a graphical abstract including relevant 
 
 
 <p align="center">
-<img src="images/uc1.png" width="450">
+<img src="images/uc1.png" width="550">
 </p>
 **Figure 1.**
 GRAPH-SEARCH screens dedicated to UC1. 
@@ -72,7 +72,7 @@ The graphical abstract in Figure 5A expresses this hypothesis. Here, two relatio
 Results can be ranked by the number of citations; we found two publications particularly interesting, by [(Yamaguchi et al., 2021)](https://doi.org/10.1038/s41467-021-27097-8) and [(Gupta et al., 2021)](https://doi.org/10.1007%2Fs10741-021-10076-y), as they propose solutions for the prevention and treatment of the side effects of COVID-19 for patients with cardiovascular diseases.
 
 <p align="center">
-<img src="images/uc5.png" width="450">
+<img src="images/uc5.png" width="650">
 </p>
 **Figure 3.**
 Graphical abstract of UC5 (A) and found paths (B)}
@@ -89,7 +89,7 @@ On the Results page, 190 bibliographic resources are provided. The top-ranked on
 The following results do not explain the relationship between the COVID-19 Moderna Vaccine and COVID-19 through Myopericarditis, as they explain only three relations. These results, for instance, report adverse events of Myocarditis after vaccination in the US ([(Oster et al., 2022)](https://doi.org/10.1001/jama.2021.24110)) and Korea [(Lee et al., 2022)](https://doi.org/10.4168/aard.2022.10.1.9).
 
 <p align="center">
-<img src="images/uc6.png" width="450">
+<img src="images/uc6.png" width="650">
 </p>
 **Figure 4.**
 Graphical abstract of UC6 (A) and found paths (B)
