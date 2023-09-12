@@ -40,11 +40,18 @@ At this point, the user can consider other portions of the graphical abstract, o
 Cystic fibrosis is a disorder that affects mostly the lungs, the digestive system, and other organs in the body. 
 It is widely known that also COVID-19 affects the respiratory system.
 _How has their connection been investigated in CORD-19?_
-The simplest possible graphical abstract in GRAPH-SEARCH holds two nodes (cystic fibrosis and COVID-19) connected by one relationship of co-occurrence. `Cystic fibrosis` is represented by UMLS concept ID C0010674; and `COVID-19` by the UMLS concept ID C5203670.
+The simplest possible graphical abstract in GRAPH-SEARCH holds two nodes (cystic fibrosis and COVID-19) connected by one relationship of co-occurrence, see Figure 2. `Cystic fibrosis` is represented by UMLS concept ID C0010674; and `COVID-19` by the UMLS concept ID C5203670.
 The two concepts are not directly connected within the network; among the proposed paths in the expansion, we choose the one through the concept `Respiratory secretion viscosity alteration` (UMLS ID 3537094).
 Only one publication in CORD-19 explains this path, covering it completely, with an NPMI sum of 0.5668. [(Kratochvil et al., 2022)](https://doi.org/10.1172/jci.insight.152629) characterized the composition of respiratory secretions of intubated COVID-19 patients finding that they closely resemble those of cystic fibrosis, a minor observation unrelated to clinical severity. In general, the lack of relevant clinical references confirmed our expectation that cystic fibrosis did not impact COVID-19 severity.
 
 
+<p align="center">
+<img src="images/uc2.png" width="350">
+</p>
+
+**Figure 2.**
+Graphical abstract of UC2 representing the simplest query in GRAPH-SEARCH, with only two concepts.}
+    
 
 ***
 
@@ -54,7 +61,7 @@ More specifically, [(Perico et al., 2022)](https://doi.org/10.1016/S1473-3099(22
 In our graphical abstract, we include as main concepts `COVID-19` (C5203670) - 
 `Outpatients` (C0029921) - 
 `Anti-Inflammatory Agents, Non Steroidal` (C0003211) -
-`Cyclooxygenase 2 Inhibitors` (C1257954), the last being a specific class of NSAIDs.
+`Cyclooxygenase 2 Inhibitors` (C1257954), the last being a specific class of NSAIDs. See Figure 3.
 
 In this case, no expansion of the original graphical abstract is performed, as all the relationships are present in the semantic network. The Results page contains a list of 440 publications, whose abstracts discuss the concepts in the graphical abstract from different perspectives and approaches. 
 The top three results include work from
@@ -63,10 +70,19 @@ The top three results include work from
 [(Sava et al., 2021)](https://doi.org/10.4414/smw.2021.20550) -- exposing the results of a ninety-day treatment of patients with severe COVID with a specific NSAID drug, tocilizumab. 
 
 
+
+<p align="center">
+<img src="images/uc3.png" width="450">
+</p>
+
+**Figure 3.**
+Graphical abstract of UC3, with a chain of four concepts.}
+    
+
 ***
 
 ## UC4. Elevated blood glucose levels and COVID-19 severity
-Elevated blood glucose levels are considered a risk factor for the severity of the disease. With GRAPH-SEARCH, we compose a Y-shaped graphical abstract (see Figure 2), expressing that 
+Elevated blood glucose levels are considered a risk factor for the severity of the disease. With GRAPH-SEARCH, we compose a Y-shaped graphical abstract (see Figure 4), expressing that 
 (high levels of blood glucose) or (higher blood glucose) can induce a severe illness.
 This example makes sophisticated use of 'utils' terms that indicate a qualitative concept (such as high, increased), a qualifier (level), or a causative connector (induces). These are provided in a specific list of the concepts' browsers of GRAPH-SEARCH.
 
@@ -93,7 +109,7 @@ Results can be ranked by the number of citations; we found two publications part
 <img src="images/uc5.png" width="650">
 </p>
 
-**Figure 3.**
+**Figure 5.**
 Graphical abstract of UC5 (A) and found paths (B)}
 
 
@@ -114,5 +130,5 @@ The following results do not explain the relationship between the COVID-19 Moder
 <img src="images/uc6.png" width="650">
 </p>
 
-**Figure 4.**
+**Figure 6.**
 Graphical abstract of UC6 (A) and found paths (B)
