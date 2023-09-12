@@ -56,9 +56,8 @@ This example makes sophisticated use of `utils' terms that indicate a qualitativ
 As a result, we obtain a  list of 395 results, where the top-ranked publication explains 5/5 relationships: Logette \emph{et~al.}~\cite{logette2021machine} reports on the relationship between blood glucose levels and the severity of COVID-19.
 All following publications, ranked in descending order by the number of explained relationships of the original graphical abstract, explain at most 3/5 relations.
 
-
 ![uc4](images/uc4.png "uc4")
-**Figure 4. **
+**Figure 4.**
 Graphical abstract of UC4, with UMLS concepts ids in red.}
     
 
@@ -69,7 +68,7 @@ Results can be ranked by number of citations; we found two publications particul
 \cite{yamaguchi2021ace2} and Gupta et al. \cite{gupta2021challenge}, as they propose solutions for the prevention and treatment of the side effects of COVID-19 for patients with cardiovascular diseases.
 
 ![uc5](images/uc5.png "uc5")
-**Figure 3. **
+**Figure 3.**
 Graphical abstract of UC5 (A) and found paths (B)}
 
 ##UC6. COVID-19 Vaccines and Myocarditis
@@ -84,5 +83,5 @@ On the Results page, 190 bibliographic resources are provided. The top-ranked on
 The following results do not explain the relationship between the COVID-19 Moderna Vaccine and COVID-19 through Myopericarditis, as they explain only three relations. These results, for instance, report adverse events of Myocarditis after vaccination in the US \cite{oster2022myocarditis} and Korea \cite{coreanreport2022}.
 
 ![uc5](images/uc5.png "uc5")
-**Figure 4. **
+**Figure 4.**
 Graphical abstract of UC6 (A) and found paths (B)
