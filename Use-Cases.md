@@ -50,7 +50,7 @@ Only one publication in CORD-19 explains this path, covering it completely, with
 </p>
 
 **Figure 2.**
-Graphical abstract of UC2 representing the simplest query in GRAPH-SEARCH, with only two concepts.}
+Graphical abstract of UC2 representing the simplest query in GRAPH-SEARCH, with only two concepts.
     
 
 ***
@@ -72,11 +72,11 @@ The top three results include work from
 
 
 <p align="center">
-<img src="images/uc3.png" width="450">
+<img src="images/uc3.png" width="550">
 </p>
 
 **Figure 3.**
-Graphical abstract of UC3, with a chain of four concepts.}
+Graphical abstract of UC3, with a chain of four concepts.
     
 
 ***
@@ -94,7 +94,7 @@ All following publications, ranked in descending order by the number of explaine
 </p>
 
 **Figure 4.**
-Graphical abstract of UC4, with UMLS concepts ids in red.}
+Graphical abstract of UC4, with UMLS concepts ids in red.
     
 
 
@@ -110,7 +110,7 @@ Results can be ranked by the number of citations; we found two publications part
 </p>
 
 **Figure 5.**
-Graphical abstract of UC5 (A) and found paths (B)}
+Graphical abstract of UC5 (A) and found paths (B).
 
 
 ***
