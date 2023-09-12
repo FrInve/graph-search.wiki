@@ -1,3 +1,10 @@
+```diff
+- Please be aware! -
+Check out our use cases in the [dedicated page](Use-Cases).
+```
+
+***
+
 ## Our motivation
 Searching for information over graphs is rather intuitive, as users can express queries in the form of graph patterns. We consider the use of “graphical abstracts” (small graphs of concepts) as a means for expressing graph searches over existing biomedical literature, providing an interesting new application for exploring the supporting literature of given research findings.
 
@@ -13,8 +20,16 @@ GRAPH-SEARCH is built on top of state-of-the-art graph and data technologies: [N
 
 `662.105 MINED PAPERS`
 
-`128.249 CONCEPTS FOUND`
+`128.249 CONCEPTS`
 
-`47.198.965 RELATIONS FOUND`
+`47.198.965 RELATIONS`
 
-### Check out our use cases [HERE](Use-Cases)
+### Check out our use cases in the [dedicated page](Use-Cases).
+
+***
+
+_The GRAPH-SEARCH application was designed and developed by [Francesco Invernici](https://frinve.com/), [Prof. Anna Bernasconi](https://annabernasconi.faculty.polimi.it/), and [Prof. Stefano Ceri](https://ceri.faculty.polimi.it/).
+
+Deparment of Electronics, Information,and Bioengineering (DEIB), Politecnico di Milano
+
+The authors acknowledge and thank [Luca Minotti](https://lucagrammer.github.io/?from=graph-search) for implementing the front-end of the GRAPH-SEARCH web application.
