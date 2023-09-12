@@ -7,10 +7,10 @@ UC5 and UC6 represent more complex shapes with nodes forming triangles.
 ## UC1. Genetic mechanisms of critical illness in COVID-19
 Pairo-Castineira et al. \cite{pairo2021genetic} aims to reveal previously undescribed molecular mechanisms of critical illness in patients with COVID-19 with genome-wide studies. 
 The results of such studies may provide therapeutic targets to modulate the host immune response to promote survival.
-Inspired by this publication, we create a graphical abstract including relevant human genes that are related to higher or lower severity of COVID-19 (IFNAR2, CCR2, and TYK2 genes) and we link them to the change in the severity of the disease (see Figure 1A).
+Inspired by this publication, we create a graphical abstract including relevant human genes that are related to higher or lower severity of COVID-19 (**IFNAR2**, CCR2, and TYK2 genes) and we link them to the change in the severity of the disease (see Figure 1A).
 
 ![uc1](images/uc1.png "uc1")
-**Figure 1. **
+**Figure 1.**
 GRAPH-SEARCH screens dedicated to UC1. 
     (A) Graphical abstract;
     (B) Find paths;
