@@ -9,7 +9,7 @@ Pairo-Castineira \emph{et~al.} \cite{pairo2021genetic} aims to reveal previously
 The results of such studies may provide therapeutic targets to modulate the host immune response to promote survival.
 Inspired by this publication, we create a graphical abstract including relevant human genes that are related to higher or lower severity of COVID-19 (IFNAR2, CCR2, and TYK2 genes) and we link them to the change in the severity of the disease (see Figure~\ref{fig:uc1}A).
 
-![screencapture_frames](images/uc1.png)
+![uc1](images/uc.png "uc1")
 GRAPH-SEARCH screens dedicated to UC1. 
     (A) Graphical abstract;
     (B) Find paths;
