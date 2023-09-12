@@ -36,7 +36,7 @@ At this point, the user can consider other portions of the graphical abstract, o
 ***
 
 
-##UC2. COVID-19 and cystic fibrosis
+## UC2. COVID-19 and cystic fibrosis
 Cystic fibrosis is a disorder that affects mostly the lungs, the digestive system, and other organs in the body. 
 It is widely known that also COVID-19 affects the respiratory system.
 _How has their connection been investigated in CORD-19?_
@@ -48,7 +48,7 @@ Only one publication in CORD-19 explains this path, covering it completely, with
 
 ***
 
-##UC3. COVID-19 and NSAIDs
+## UC3. COVID-19 and NSAIDs
 During the second year of the pandemic interest arose in the possibility of intervening at the onset of mild-to-moderate COVID-19 symptoms in outpatients (instead of hospitalized patients); it was suggested that this could prevent the progression to a more severe illness and long-term complications.
 More specifically, [(Perico et al., 2022)](https://doi.org/10.1016/S1473-3099(22)00433-9) investigated the use of anti-inflammatory drugs, especially non-steroidal anti-inflammatory drugs (NSAIDs) as a therapeutic strategy. 
 In our graphical abstract, we include as main concepts `COVID-19` (C5203670) - 
@@ -65,7 +65,7 @@ The top three results include work from
 
 ***
 
-##UC4. Elevated blood glucose levels and COVID-19 severity
+## UC4. Elevated blood glucose levels and COVID-19 severity
 Elevated blood glucose levels are considered a risk factor for the severity of the disease. With GRAPH-SEARCH, we compose a Y-shaped graphical abstract (see Figure 2), expressing that 
 (high levels of blood glucose) or (higher blood glucose) can induce a severe illness.
 This example makes sophisticated use of 'utils' terms that indicate a qualitative concept (such as high, increased), a qualifier (level), or a causative connector (induces). These are provided in a specific list of the concepts' browsers of GRAPH-SEARCH.
@@ -84,7 +84,7 @@ Graphical abstract of UC4, with UMLS concepts ids in red.}
 
 ***
 
-##UC5. COVID-19, ACE2, and cardiovascular diseases
+## UC5. COVID-19, ACE2, and cardiovascular diseases
 [(Patel et al., 2019)](https://doi.org/10.1183%2F13993003.03730-2020) hypothesized that  SARS-CoV-2 infection could be associated with the shedding of ACE2 from cell membranes leading to increased plasma ACE2 activity levels. In their study, they evaluate the implications and the consequences of COVID-19 pathogenesis. In particular, they claim that in patients with cardiovascular diseases, there is increased “shedding” of ACE2, and higher circulating levels are associated with the downregulation of membrane-bound ACE2. 
 The graphical abstract in Figure 5A expresses this hypothesis. Here, two relationships are not found in the semantic network; the first paths suggested by the system as possible explanations are not meaningful w.r.t. the context, thus we select alternative concepts, i.e., `Subacute Endocarditis` and `Intensive Care Unit` (see Figure 5B).
 Results can be ranked by the number of citations; we found two publications particularly interesting, by [(Yamaguchi et al., 2021)](https://doi.org/10.1038/s41467-021-27097-8) and [(Gupta et al., 2021)](https://doi.org/10.1007%2Fs10741-021-10076-y), as they propose solutions for the prevention and treatment of the side effects of COVID-19 for patients with cardiovascular diseases.
@@ -99,7 +99,7 @@ Graphical abstract of UC5 (A) and found paths (B)}
 
 ***
 
-##UC6. COVID-19 Vaccines and Myocarditis
+## UC6. COVID-19 Vaccines and Myocarditis
 The side effects of vaccines are a topic of relevance.
 Here, we investigate the connection between events of heart inflammation (e.g., myocarditis) among adolescents and the COVID-19 Moderna vaccine. 
 We compose a graphical abstract in GRAPH-SEARCH with four nodes (see Figure 6A); a triangle is formed by
