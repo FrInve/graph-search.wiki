@@ -131,4 +131,4 @@ The following results do not explain the relationship between the COVID-19 Moder
 </p>
 
 **Figure 6.**
-Graphical abstract of UC6 (A) and found paths (B)
+Graphical abstract of UC6 (A) and found paths (B).
