@@ -9,9 +9,12 @@ To make CORD-19 searchable with graph patterns, we summarize its content as a gr
 GRAPH-SEARCH, a search engine for the exploration of scientific literature using the “graphical abstract” paradigm. GRAPH-SEARCH outputs a list of ranked publications relevant for the user query.
 GRAPH-SEARCH is built on top of state-of-the-art graph and data technologies: [Neo4j](https://neo4j.com/product/neo4j-graph-database/), [MariaDB](https://mariadb.org/), [sciSpaCy](https://allenai.github.io/scispacy/), and [NetworkX](https://networkx.org/).
 
+## GRAPH-SEARCH in numbers
+
 `662.105 MINED PAPERS`
 
 `128.249 CONCEPTS FOUND`
 
 `47.198.965 RELATIONS FOUND`
 
+### Check out our use cases [HERE](Use-Cases)
