@@ -27,7 +27,9 @@ GRAPH-SEARCH is built on top of state-of-the-art graph and data technologies: [N
 
 ***
 
-_The GRAPH-SEARCH application was designed and developed by [Francesco Invernici](https://frinve.com/), [Prof. Anna Bernasconi](https://annabernasconi.faculty.polimi.it/), and [Prof. Stefano Ceri](https://ceri.faculty.polimi.it/).
+_Acknowledgement_
+
+The GRAPH-SEARCH application was designed and developed by [Francesco Invernici](https://frinve.com/), [Prof. Anna Bernasconi](https://annabernasconi.faculty.polimi.it/), and [Prof. Stefano Ceri](https://ceri.faculty.polimi.it/).
 
 Deparment of Electronics, Information,and Bioengineering (DEIB), Politecnico di Milano
 
