@@ -76,6 +76,7 @@ All following publications, ranked in descending order by the number of explaine
 <p align="center">
 <img src="images/uc4.png" width="450">
 </p>
+
 **Figure 4.**
 Graphical abstract of UC4, with UMLS concepts ids in red.}
     
@@ -91,6 +92,7 @@ Results can be ranked by the number of citations; we found two publications part
 <p align="center">
 <img src="images/uc5.png" width="650">
 </p>
+
 **Figure 3.**
 Graphical abstract of UC5 (A) and found paths (B)}
 
@@ -111,5 +113,6 @@ The following results do not explain the relationship between the COVID-19 Moder
 <p align="center">
 <img src="images/uc6.png" width="650">
 </p>
+
 **Figure 4.**
 Graphical abstract of UC6 (A) and found paths (B)
