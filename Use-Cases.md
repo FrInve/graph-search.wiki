@@ -9,7 +9,10 @@ UC5 and UC6 represent more complex shapes with nodes forming triangles.
 The results of such studies may provide therapeutic targets to modulate the host immune response to promote survival.
 Inspired by this publication, we create a graphical abstract including relevant human genes that are related to higher or lower severity of COVID-19 (**IFNAR2**, CCR2, and TYK2 genes) and we link them to the change in the severity of the disease (see Figure 1A).
 
-![uc1](images/uc1.png "uc1")
+
+<p align="center">
+<img src="images/uc1.png" width="250">
+</p>
 **Figure 1.**
 GRAPH-SEARCH screens dedicated to UC1. 
     (A) Graphical abstract;
