@@ -1,5 +1,6 @@
 ```diff
-- Check out our use cases - described [here](Use-Cases)
+- Check out our use cases - 
+described [here](Use-Cases)
 ```
 
 ***
