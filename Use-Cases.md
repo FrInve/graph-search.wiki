@@ -16,6 +16,8 @@ Inspired by this publication, we create a graphical abstract including relevant 
 <img src="images/uc1.png" width="650">
 </p>
 
+![prova](images/uc1.png "prova")
+
 **Figure 1.**
 GRAPH-SEARCH screens dedicated to UC1. 
     (A) Graphical abstract;
