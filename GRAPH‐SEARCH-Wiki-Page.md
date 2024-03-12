@@ -1,3 +1,14 @@
+***
+
+Visit us at http://geco.deib.polimi.it/graph-search
+
+***
+
+Our system is made fully available online. The primary URL to reach it is http://gmql.eu/graph-search. 
+There may be times around the year when this will not be reachable due to maintenance activity. In such cases, we kindly ask visitors to refer to this alternative URL: http://geco.deib.polimi.it/graph-search. We apologize for any inconvenience.
+
+
+
 ```diff
 - Check out our use cases! - 
 ``` 
@@ -35,3 +46,5 @@ The GRAPH-SEARCH application was designed and developed by [Francesco Invernici]
 Deparment of Electronics, Information,and Bioengineering (DEIB), Politecnico di Milano
 
 The authors acknowledge and thank [Luca Minotti](https://lucagrammer.github.io/?from=graph-search) for implementing the front-end of the GRAPH-SEARCH web application.
+
+***
