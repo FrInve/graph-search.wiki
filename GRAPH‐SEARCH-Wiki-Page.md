@@ -7,13 +7,6 @@ Visit us at http://geco.deib.polimi.it/graph-search
 Our system is made fully available online. The primary URL to reach it is http://gmql.eu/graph-search. 
 There may be times around the year when this will not be reachable due to maintenance activity. In such cases, we kindly ask visitors to refer to this alternative URL: http://geco.deib.polimi.it/graph-search. We apologize for any inconvenience.
 
-
-
-```diff
-- Check out our use cases! - 
-``` 
-They are described [here](./Use-Cases) and are featured on [GRAPH-SEARCH](http://gmql.eu/graph-search/) home page.
-
 ***
 
 ## Our motivation
@@ -35,7 +28,9 @@ GRAPH-SEARCH is built on top of state-of-the-art graph and data technologies: [N
 
 `47.198.965 RELATIONS`
 
-**Check out our use cases on the [dedicated page](Use-Cases).**
+**Check out our use cases! They are described [here](./Use-Cases) and are featured on [GRAPH-SEARCH](http://gmql.eu/graph-search/) home page.**
+
+***
 
 ***
 
