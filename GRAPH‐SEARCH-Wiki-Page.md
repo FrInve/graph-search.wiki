@@ -1,6 +1,6 @@
 ***
 
-Visit us at http://geco.deib.polimi.it/graph-search
+Visit us at http://gmql.eu/graph-search
 
 ***
 
